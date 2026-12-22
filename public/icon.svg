@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#18181B"/>
+  <rect x="44" y="44" width="424" height="424" rx="64" fill="none" stroke="#254EDB" stroke-width="10" opacity="0.9"/>
+  <!-- Stylized geometric tattoo needle nib + registration cross -->
+  <g transform="translate(256, 256)" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 -132 L58 -24 L26 68 L0 112 L-26 68 L-58 -24 Z"/>
+    <line x1="0" y1="0" x2="0" y2="112"/>
+    <circle cx="0" cy="-18" r="16" fill="#254EDB" stroke="#FFFFFF" stroke-width="10"/>
+    <!-- Registration marks -->
+    <line x1="-116" y1="0" x2="-82" y2="0" stroke="#93C5FD" stroke-width="8"/>
+    <line x1="82" y1="0" x2="116" y2="0" stroke="#93C5FD" stroke-width="8"/>
+    <line x1="0" y1="-160" x2="0" y2="-144" stroke="#93C5FD" stroke-width="8"/>
+    <line x1="0" y1="126" x2="0" y2="152" stroke="#93C5FD" stroke-width="8"/>
+  </g>
+</svg>

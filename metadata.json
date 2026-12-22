@@ -1,0 +1,6 @@
+{
+  "name": "TintaPrint Studio",
+  "description": "Offline-ready tattoo design, sketch & stencil studio with AI tattoo generator and direct Epson L3210 & universal printer setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
